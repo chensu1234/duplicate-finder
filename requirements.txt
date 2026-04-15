@@ -1,0 +1,6 @@
+click>=8.0.0
+colorama>=0.4.4
+tqdm>=4.62.0
+pyyaml>=6.0
+rich>=12.0.0
+send2trash>=1.8.0
